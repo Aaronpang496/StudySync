@@ -3,7 +3,7 @@
 <a href="https://lounge.ai/@aaronpang496"><img src="https://lounge.ai/api/badge/aaronpang496" alt="Aaron Pang on AI Lounge" height="28"></a>
 
 A Streamlit study arcade that turns vocabulary and exam panic into 6 mini-games, powered by XP, 5-heart survival modes, and free Pollinations AI decks—with $0.00 in server budget. 📚🔥
-👉 Live link: https://aaronpang496.github.io/StudySync/
+👉 Live link: https://studysync-hlzzpjye23smhg43h4jtyq.streamlit.app/
 
 *(Yes, a Secondary 1 student built this. No, it will not automatically pass my math tests.)*
 
